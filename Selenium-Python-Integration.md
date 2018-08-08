@@ -24,12 +24,12 @@ Test method names or function names should start with “test_”, as in test_ex
 
 Calling pytest --collect-only is a useful way to see what tests pytest will discover, without actually running the tests.
 
-**How to run pytest in command line multiple ways:**  
-Run the tests in module : py.test test_mod.py  
-Run all test below some path : py.test somepath
-Only run test_method in test_module : py.test test_module.py ::test_method
-To print statement : -s
-Verbose: -v
+**How to run pytest in command line multiple ways:**    
+Run the tests in module : py.test test_mod.py    
+Run all test below some path : py.test somepath  
+Only run test_method in test_module : py.test test_module.py ::test_method  
+To print statement : -s  
+Verbose: -v  
 
 **pytest-sample code**
 
