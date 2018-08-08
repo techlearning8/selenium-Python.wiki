@@ -11,6 +11,10 @@ Keep the same source folder for installation and complete the installation
 Type command in command prompt: pip3 install selenium
 Check if Selenium is installed - Pycharm Setting>Project Name>Project Interpreter(Selenium should show up)
 
+**Install Pytest**  
+Type command in command prompt: pip3 install pytest  
+
+
 **Pytest naming conventions**
 File names should start or end with “test”, as in test_example.py or example_test.py.
 
