@@ -26,7 +26,7 @@ Calling pytest --collect-only is a useful way to see what tests pytest will disc
 
 #setting fixture means allowing to run setup before method has the parameter passed
 
-@pytest.fixture()
+@pytest.fixture()  
 def setUp():  
     print("Run this before every method")
 
