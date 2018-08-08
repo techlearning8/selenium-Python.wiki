@@ -41,3 +41,15 @@ def test_methodB(setUp):
     print("Runing method B")
 
 #Use command to see detailed output for each test: py.test -v -s`
+
+**More about pytest fixture:**
+#setting fixture means allowing to run setup before method has the parameter passed
+
+@pytest.yield_fixture()
+def setUp():  
+    print("Run this before every method")  
+
+#fixture anything before yield keyword runs before every method and after yield keyword runs after every method  
+    
+    yield  
+    print("Run this after every method")  
