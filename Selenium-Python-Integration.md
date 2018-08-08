@@ -19,3 +19,21 @@ If tests are defined as methods on a class, the class name should start with “
 Test method names or function names should start with “test_”, as in test_example. Methods with names that don’t match this pattern won’t be executed as tests.
 
 Calling pytest --collect-only is a useful way to see what tests pytest will discover, without actually running the tests.
+
+**pytest-sample code**
+
+`import pytest
+
+#setting fixture means allowing to run setup before method has the parameter passed
+
+@pytest.fixture()
+def setUp():
+    print("Run this before every method")
+
+def test_methodA(setUp):
+    print("Runing method A")
+
+def test_methodB(setUp):
+    print("Runing method B")
+
+#Use command to see detailed output for each test: py.test -v -s`
