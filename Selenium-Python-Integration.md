@@ -30,6 +30,8 @@ Run all test below some path : py.test somepath
 Only run test_method in test_module : py.test test_module.py ::test_method  
 To print statement : -s  
 Verbose: -v  
+To see path of a directory -right click on folder and copy path.  
+
 
 **pytest-sample code**
 
