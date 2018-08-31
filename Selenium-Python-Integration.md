@@ -62,3 +62,11 @@ def setUp():
     
     yield    
     print("Run this after every method")    
+
+
+
+-------------------------------------------------------------------------------------------------------------
+**Running test case in order**  
+install ordering package: pip3 install pytest-ordering
+
+
