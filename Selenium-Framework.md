@@ -12,4 +12,9 @@ Framework:
 * Page class - contains Page methods which perform actions on those web elements  
 
 **Advantages of Page Object Model**
+1. Cleaner code and easy to understand
+1. Tests are more readable,flexible and maintainable
+1. Reusable code that reduces redundancy of codes
+1. Shorten the learning curve for tester and help QA team meets timeline  
+
 
