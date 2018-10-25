@@ -70,3 +70,9 @@ def setUp():
 install ordering package: pip3 install pytest-ordering
 Refer : https://pytest-ordering.readthedocs.io/en/develop/
 
+
+----------------------------------------------------------------------------------------------------------------
+**HTML Report**  
+Install Pytest HTML plugin:
+
+pip3 install pytest-html
