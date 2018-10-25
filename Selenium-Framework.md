@@ -69,13 +69,16 @@ Create home package under pages to organize pages(Element finding,clicking,every
 * COnvert test class to unit test or pytest class
 
 
-**Refactoring Page Object Class:**
-Add all element as key value pair(locator) in page class
-Convert locator in to web element using for each locator:     
+**Refactoring Page Object Class:**  
+Add all element as key value pair(locator) in page class  
+Convert locator in to web element using for each locator by defining as method and return:     
 `def getLoginLink(self):  
 `
         `return self.driver.find_element(By.LINK_TEXT,self._loginLink)`
-where _loginLink is locator( _loginLink="Login")
+where _loginLink is locator( _loginLink="Login")  
+
+Create method for every action in page object class (e.g: click,sendKeys)  
+
 
 
 
