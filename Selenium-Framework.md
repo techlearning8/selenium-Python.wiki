@@ -17,4 +17,19 @@ Framework:
 1. Reusable code that reduces redundancy of codes
 1. Shorten the learning curve for tester and help QA team meets timeline  
 
+**Real Time Example**  
+Login Page:  
+1. Login with valid credentials
+2. Login with invalid credentials and verify error message  
+
+Course Page:  
+1. Search for Javascript course  
+2. Verify there is only course displayed  
+
+Complete Workflow:  
+1. Search for course  
+2. Click on it and then click Enroll  
+3. Enter payment information(invalid)  
+4. Click Enroll
+
 
