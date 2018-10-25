@@ -70,5 +70,11 @@ Create home package under pages to organize pages(Element finding,clicking,every
 
 
 **Refactoring Page Object Class:**
-Add all element as key value pair(locator)
+Add all element as key value pair(locator) in page class
+Convert locator in to web element using for each locator:     
+`def getLoginLink(self):`
+        `return self.driver.find_element(By.LINK_TEXT,self._loginLink)`
+where _loginLink is locator( _loginLink="Login")
+
+
 
