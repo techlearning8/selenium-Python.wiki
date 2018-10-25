@@ -9,5 +9,7 @@ Framework:
 * Design pattern to structure tests to create web UI elements and actions
 * One page class for each web page in application
 * Page class- Find the WebElements of web page.
-* Page class - contains Page methods which perform actions on those web elements
+* Page class - contains Page methods which perform actions on those web elements  
+
+**Advantages of Page Object Model**
 
