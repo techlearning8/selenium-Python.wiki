@@ -67,3 +67,8 @@ Create home package under pages to organize pages(Element finding,clicking,every
 * Page class will have the page specific code- find element,click,sendKey etc. and form a method under page class  
 * In test class- import the page class method,create object of page class, call the method as mentioned from page class in test class
 * COnvert test class to unit test or pytest class
+
+
+**Refactoring Page Object Class:**
+
+
