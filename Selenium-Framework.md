@@ -57,4 +57,7 @@ configuration files  -data files,configuration files
 
 Screenshots(To store screenshots)  
 
+---------------------
+Create new Project>Create python packages for base,pages,test,utilities and configuration files. Directory for screenshots.
+
 
