@@ -36,14 +36,25 @@ Complete Workflow:
 
 
 base(base classes)  
-|
-pages(page classes)
-|
-tests(test classes)
-|
-utilities(Utility Classes)- Reading data,taking screenshots,doing some additional actions
-|
-configuration files
-|
-Screenshots(To store screenshots)
+  
+|  
+
+pages(page classes)  
+
+|  
+
+tests(test classes)  
+
+|  
+
+utilities(Utility Classes)- Reading data,taking screenshots,doing some additional actions  
+
+|  
+
+configuration files  
+
+|  
+
+Screenshots(To store screenshots)  
+
 
