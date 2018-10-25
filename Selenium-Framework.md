@@ -60,4 +60,4 @@ Screenshots(To store screenshots)
 ---------------------
 Create new Project>Create python packages for base,pages,test,utilities and configuration files. Directory for screenshots.  
 Create home package under test to organize the test classes
-Create home package under pages to organize pages
+Create home package under pages to organize pages(Element finding,clicking,everything move to PageClass)
