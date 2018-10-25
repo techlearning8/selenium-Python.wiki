@@ -75,4 +75,7 @@ Refer : https://pytest-ordering.readthedocs.io/en/develop/
 **HTML Report**  
 Install Pytest HTML plugin:
 
-pip3 install pytest-html
+pip3 install pytest-html  
+
+To generate HTML report :  Run the below command
+py.test -s -v pytestPackage/test_case_demo1.py `--html=htmlreport.html`
