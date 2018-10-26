@@ -88,7 +88,7 @@ e.g:   def enterPassword(self, password):
 * 1. Add element presence code
 * 1. Add element click or retrieval method
 *    Then utilize(import) base driver class to pages> to every page classes:
-   
+   pass base class name as parameter to page class and call super under init method of page class
    
 
 
