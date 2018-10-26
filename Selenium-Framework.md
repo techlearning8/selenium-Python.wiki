@@ -78,6 +78,10 @@ Convert locator in to web element using for each locator by defining as method a
 where _loginLink is locator( _loginLink="Login")  
 
 Create method for every action in page object class (e.g: click,sendKeys)  
+e.g:   def enterPassword(self, password):
+         self.getPasswordField().send_keys(password)
+
+**Creating Custom selenium driver class and add it in under base package**
 
 
 
