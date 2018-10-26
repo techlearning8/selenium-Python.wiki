@@ -82,11 +82,14 @@ e.g:   def enterPassword(self, password):
          self.getPasswordField().send_keys(password)
 
 **Creating Custom selenium driver class and add it in under base package**
-1. Create based driver class under base package
-1. define element locator type and shorten the code statement
-1. Add exception code
-1. Add element presence code
-1. Add element click or retrieval method
+* 1. Create based driver class under base package
+* 1. define element locator type and shorten the code statement
+* 1. Add exception code
+* 1. Add element presence code
+* 1. Add element click or retrieval method
+*    Then utilize(import) base driver class to pages> to every page classes:
+   
+   
 
 
 
