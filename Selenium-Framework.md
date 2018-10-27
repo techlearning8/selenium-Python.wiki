@@ -106,4 +106,8 @@ to
 where elementClick is defined under seleniumDriver class(under base class)
 
 **Logging to Automation Framework:**
-Create logger class to utilities package
+1. Create logger class to utilities package
+1. import logger to seleniumDriver class(base package) and call the logger method
+1. Set DEBUG method as defualt 
+1. Convert print statement of seleniumDriver class(base package) to log.info
+
