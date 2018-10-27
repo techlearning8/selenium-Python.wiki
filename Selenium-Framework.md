@@ -91,7 +91,8 @@ e.g:   def enterPassword(self, password):
    pass base class name as parameter to page class and call super under init method of page class
    
 **Refractor page object again by utilizing the selenium driver(base package) class method**
-
+Import/inherit selenium driver class to page class
+update the method of page class
 
 
 
