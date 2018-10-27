@@ -90,6 +90,7 @@ e.g:   def enterPassword(self, password):
 *    Then utilize(import) base driver class to pages> to every page classes:
    pass base class name as parameter to page class and call super under init method of page class
    
+**Refractor page object again by utilizing the selenium driver(base package) class method**
 
 
 
