@@ -93,6 +93,14 @@ e.g:   def enterPassword(self, password):
 **Refractor page object again by utilizing the selenium driver(base package) class method**
 Import/inherit selenium driver class to page class
 update the method of page class
+Convert the code of page class from:
+`**    def clickLoginLink(self):**`
+        `**self.getLoginLink().click()**`
+
+to 
 
 
+`    def clickLoginLink(self):`
+        `self.elementClick()`
 
+where elementClick is defined under seleniumDriver class(under base class)
