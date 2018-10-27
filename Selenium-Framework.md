@@ -104,3 +104,6 @@ to
         `self.elementClick()`
 
 where elementClick is defined under seleniumDriver class(under base class)
+
+**Logging to Automation Framework:**
+Create logger class to utilities package
