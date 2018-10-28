@@ -111,4 +111,4 @@ where elementClick is defined under seleniumDriver class(under base class)
 1. Set DEBUG method as defualt 
 1. Convert print statement of seleniumDriver class(base package) to log.info
 
-Write the test case in page class(pages package) and run/call testcase in testclass(tests)
+Write the methods in page class(pages package) and use it in test class(tests package) to write actual test case
