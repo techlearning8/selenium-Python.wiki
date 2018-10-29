@@ -125,4 +125,5 @@ Create webDriverFactory under base class package to instantiate the web driver a
 
 ------------------------------------------------------------------------------
 **Screenshots**
-Add screenshot method under seleniumDriver class(base package)
+* Add screenshot method under seleniumDriver class(base package)
+* Call screenshot method under Test result Pass or Fail Condition
