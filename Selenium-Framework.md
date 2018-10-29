@@ -117,3 +117,5 @@ where elementClick is defined under seleniumDriver class(under base class)
 ----------------------------------------------------------------------------------------------------------------------
 Create webDriverFactory under base class package to instantiate the web driver and browsers  
 
+--------------------------------------------
+Add teststatus class under utility package for better test assertion
