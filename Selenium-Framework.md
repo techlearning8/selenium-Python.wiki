@@ -122,3 +122,7 @@ Create webDriverFactory under base class package to instantiate the web driver a
 1. Import teststatus class to testclass(login_test)
 1. Instantiate the teststatus class
 1. Replace assert to test status method
+
+------------------------------------------------------------------------------
+**Screenshots**
+Add screenshot method under seleniumDriver class(base package)
