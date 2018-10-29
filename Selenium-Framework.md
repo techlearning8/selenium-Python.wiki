@@ -113,3 +113,7 @@ where elementClick is defined under seleniumDriver class(under base class)
 
 * Write the methods in page class(pages package) and use it in test class(tests package) to write actual test case
 * Add conftest(common setup) file under tests package(root level)
+
+----------------------------------------------------------------------------------------------------------------------
+Create webDriverFactory under base class package to instantiate the web driver and browsers  
+
