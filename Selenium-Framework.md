@@ -118,4 +118,7 @@ where elementClick is defined under seleniumDriver class(under base class)
 Create webDriverFactory under base class package to instantiate the web driver and browsers  
 
 --------------------------------------------
-Add teststatus class under utility package for better test assertion
+1. Add teststatus class under utility package for better test assertion
+1. Import teststatus class to testclass(login_test)
+1. Instantiate the teststatus class
+1. Replace assert to test status method
